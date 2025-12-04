@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+}
+
+header{
+    margin-left: 70px;
+    margin-top: 40px;
+    font-family: "Inter", sans-serif;
+}
+
+section{
+    display: grid;
+    grid-auto-flow: column;
+    margin-left: 70px;
+    text-align: justify;
+    padding: 20px
+}
+
+#div-card{
+    display: grid;
+    grid-auto-flow: column;
+}
+
+h1{
+   /* Ter uma moto por assinatura nunca foi tão fácil ! */
+
+    font-weight: 400;
+    font-size: 39px;
+    line-height: 47px;
+    margin-top: 30px;
+    margin-left: 50px;
+    color: #265E7E;
+}
+
+#imagem-principal{
+    text-align: center;
+    margin-top: -35px;
+    width: 500px;
+    margin-left: 50px;
+}
+
+p{
+    /* Agora ficou mais barato e fácil ter uma moto ! */
+
+    font-weight: 400;
+    font-size: 35px;
+    line-height: 40px;
+    margin-top: 30px;
+    margin-left: 50px;
+    color: #265E7E;
+
+}
+
+.icon-esquerda{
+    margin-bottom: 200px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+
+.icon-direita{
+    margin-bottom: 200px;
+    margin-left: 20px;
+    cursor: pointer;
+
+
+}
+
+#card{
+    margin-top: 100px;
+    width: 400px;
+    cursor: pointer;
+
+}
+
+button{
+    /* Rectangle 2 */
+    background: #013D4A;
+    color:#ffffff;
+    border-radius: 8px;
+    border: none;
+    width: 316px;
+    height: 78px;
+    font-size: 30px;
+    margin-left: 90px;
+    margin-top: 30px;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color:aqua;
+    color:#013D4A
+}
